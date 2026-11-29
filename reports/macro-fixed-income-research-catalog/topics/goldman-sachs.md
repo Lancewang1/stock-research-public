@@ -1,6 +1,6 @@
 # Goldman Sachs
 
-[全部机构](README.md) · [首页及逐篇 CSV](../README.md)
+[全部机构](README.md) · [首页及逐篇 CSV](../README.md) · [量化专题与样本（3）](../quant.md#q-goldman-sachs)
 
 ## 优先阅读
 

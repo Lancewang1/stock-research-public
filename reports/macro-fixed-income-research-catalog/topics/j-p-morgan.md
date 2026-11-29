@@ -1,6 +1,6 @@
 # J.P. Morgan
 
-[全部机构](README.md) · [首页及逐篇 CSV](../README.md)
+[全部机构](README.md) · [首页及逐篇 CSV](../README.md) · [量化专题与样本（29）](../quant.md#q-j-p-morgan)
 
 ## 优先阅读
 

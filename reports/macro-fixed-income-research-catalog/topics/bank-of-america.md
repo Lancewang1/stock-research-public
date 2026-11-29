@@ -1,6 +1,6 @@
 # Bank of America
 
-[全部机构](README.md) · [首页及逐篇 CSV](../README.md)
+[全部机构](README.md) · [首页及逐篇 CSV](../README.md) · [量化专题与样本（6）](../quant.md#q-bank-of-america)
 
 ## 优先阅读
 
