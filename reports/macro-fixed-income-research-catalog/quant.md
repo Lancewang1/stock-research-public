@@ -1,6 +1,6 @@
 # 投行量化研究选读
 
-[机构导航](topics/README.md) · [宏观固收与逐篇索引](README.md) · [下载 Excel](https://raw.githubusercontent.com/Lancewang1/stock-research-public/main/reports/macro-fixed-income-research-catalog/catalog.xlsx)
+[机构导航](topics/README.md) · [衍生品策略](derivatives.md) · [宏观固收与逐篇索引](README.md) · [下载 Excel](https://raw.githubusercontent.com/Lancewang1/stock-research-public/main/reports/macro-fixed-income-research-catalog/catalog.xlsx)
 
 35 家机构中，19 家有可核实的量化样本，共 145 个量化专题。原宏观与固收目录的 35 家机构中，16 家在本次范围暂无可核实的量化样本。
 
