@@ -2,6 +2,8 @@
 
 [全部机构](README.md) · [首页及逐篇 CSV](../README.md) · [量化专题与样本（29）](../quant.md#q-j-p-morgan)
 
+[Global Quantitative Strategy 全球量化团队](../quant.md#jpm-global-quantitative-strategy) · 五份署名原件覆盖盈利预期修正、欧洲风格轮动与全球股票因子月报。
+
 ## 优先阅读
 
 以下为研究导读，所引样本不另计入目录行数。

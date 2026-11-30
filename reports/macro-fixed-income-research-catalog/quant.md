@@ -70,6 +70,19 @@ Finance Research 检索覆盖 23 个一级目录的 22,007 条文件记录，包
 
 ## J.P. Morgan
 
+<a id="jpm-global-quantitative-strategy"></a>
+### Global Quantitative Strategy
+
+J.P. Morgan 全球量化团队。2026 年 7 月 23 日原件首页右上角为 Global Markets Strategy，左栏主标题为 Global Quant Strategy，右侧作者栏以 Global Quantitative Strategy 列出 Khuram Chaudhry、Ayub Hanif 和 William Summer。下列三个已收专题可按用途追读，团队入口不另计数。
+
+- **盈利预期与价格背离**。对照一个月和三个月的净 EPS 修正、预测分歧，以及质量与风险因子的相对收益。仅核到这一期。[Global Quant Strategy · EPS Revisions Landscape: Earnings Up, Prices Down; When Revisions Don’t Deserve a Rally!（2026-07-23）](https://data.freeride-ai.io/api/v1/files/609ce629-d9bb-4cc1-a86d-096f5c7413ce/content)
+- **欧洲风格轮动**。European Quant Strategy 的 Style Investing 用欧洲量化宏观指数（QMI）判断周期阶段。2 月号解释复苏阶段为何偏好价值，7 月号分析质量风格转强的五个信号。两期作者栏均列上述三人；7 月 23 日原件第 43 页明确称这一欧洲栏目为月刊。[Style Investing: QMI = Recovery, Prefer Value, Why Quality is still Risky!（2026-02-04）](https://data.freeride-ai.io/api/v1/files/26b27646-e1b5-4559-9dd3-1928c0abb0e1/content) · [Style Investing: 5 Signals the Quality Trade is About to Turn.（2026-07-31）](https://data.freeride-ai.io/api/v1/files/417ed6ed-cc86-423a-8c33-fb5a8221ae0d/content)
+- **全球股票因子月度表现**。Global Factor Performance Summary 按 MSCI 股票市场比较估值、盈利、价格动量和质量因子；2026 年 10 月号首页注明月刊及九个市场范围。副标题月份为观察期，括号日期为发行日。[December 2024 - Quality Defies Higher-For-Longer Scenario to Lead Style Gains（2025-01-08）](https://data.freeride-ai.io/api/v1/files/13217849-efbb-4f93-b42e-710fed2e07ec/content) · [September 2026 - AI Reassessment Meets Long-End Yields Surge（2026-10-12）](https://data.freeride-ai.io/api/v1/files/5a5797fb-7100-4fb9-be46-d613a085a37d/content)
+
+较早的同名欧洲报告须按当期署名辨别。例如 2023 年 3 月 29 日 Style Investing 首页顶栏为 Global Quantitative &amp; Derivatives Strategy，作者栏为 European Equity Quantitative Strategy。[2023 年原件](https://data.freeride-ai.io/api/v1/files/b4ff501b-605b-4d69-8d04-bcf041ff0d9e/content)
+
+#### JPM 量化专题目录
+
 | 专题／栏目 | 资产／方法 | 代表报告（归档题名） | 选读理由 | 性质与依据 | 发行日 | 样本来源 |
 | --- | --- | --- | --- | --- | --- | --- |
 | FX Macro Quant | 系统化外汇 | [FX Macro Quant: More constructive on USD, but not on growth exceptionalism](https://data.freeride-ai.io/api/v1/files/72185f00-d37c-4b61-8374-3f76335b7daf/content) | 可用于跟踪套息及宏观信号对货币排序的影响。 | 持续栏目（多期可核） · 正文 | 2026-09-17 | OpenList 历史档案 |
@@ -87,11 +100,11 @@ Finance Research 检索覆盖 23 个一级目录的 22,007 条文件记录，包
 | Japan Quant Strategy | 日本股票量化 | [Japan Quant Strategy: AI Trade Reset Tests Japan Stocks’ FX Shield — CTAs Unwind JPY Shorts as Macro Funds Keep Buying Japan Equities](https://data.freeride-ai.io/api/v1/files/75f4a934-5609-4a5a-94cc-37e8e8ff4724/content) | 研究动量、汇率和系统化资金仓位在日本股票中的联系。 | 栏目（仅核一期） · 正文 | 2026-08-04 | OpenList 历史档案、旧逐篇索引 |
 | 期权入门 | 期权定价与风险 | [Options](https://data.freeride-ai.io/api/v1/files/0a9085f5-796a-46bc-a1cc-f7a6ff161833/content) | 可用于辨认期权价值的主要驱动及风险敏感度。 | 方法专题（单篇样本） · 正文 | 2026-04-29 | OpenList 历史档案 |
 | 大语言模型识别市场状态与因子轮动 | 机器学习 | [Agentic AI for Dynamic Factor Investing: LLM driven signals for regime classification and equity factor rotation](https://data.freeride-ai.io/api/v1/files/6174a363-4e76-4261-9f8e-7888a24a00dc/content) | 可用于研究如何把文本信号转化为市场状态分类，再映射到股票因子。 | 方法专题（单篇样本） · 正文 | 2026-09-17 | OpenList 历史档案 |
-| European Quant Strategy | 欧洲股票因子 | [European Quant Strategy: Style Investing: 5 Signals the Quality Trade is About to Turn.](https://data.freeride-ai.io/api/v1/files/417ed6ed-cc86-423a-8c33-fb5a8221ae0d/content) | 可用于研究欧洲市场风格轮动及质量因子的择时信号。 | 栏目（仅核一期） · 正文 | 2026-07-31 | OpenList 历史档案 |
-| Global Quant Strategy — EPS Revisions Landscape | 盈利修正因子 | [Global Quant Strategy: EPS Revisions Landscape: Earnings Up, Prices Down; When Revisions Don’t Deserve a Rally!](https://data.freeride-ai.io/api/v1/files/609ce629-d9bb-4cc1-a86d-096f5c7413ce/content) | 可用于研究盈利预期与股价背离时的横截面选股信号。 | 栏目（仅核一期） · 正文 | 2026-07-23 | OpenList 历史档案 |
+| Global Quantitative Strategy — European Quant Strategy / Style Investing | 欧洲股票因子 | [European Quant Strategy: Style Investing: 5 Signals the Quality Trade is About to Turn.](https://data.freeride-ai.io/api/v1/files/417ed6ed-cc86-423a-8c33-fb5a8221ae0d/content) | 用欧洲 QMI 比较复苏与收缩阶段的价值、质量和风险因子。 | 月刊（两期已核） · 正文 | 2026-07-31 | OpenList 历史档案 |
+| Global Quantitative Strategy — EPS Revisions Landscape | 盈利修正因子 | [Global Quant Strategy: EPS Revisions Landscape: Earnings Up, Prices Down; When Revisions Don’t Deserve a Rally!](https://data.freeride-ai.io/api/v1/files/609ce629-d9bb-4cc1-a86d-096f5c7413ce/content) | 对照净 EPS 修正、预测分歧与股价，比较质量和风险因子的相对表现。 | 栏目（仅核一期） · 正文 | 2026-07-23 | OpenList 历史档案 |
 | 外汇季节性信号 | 系统化外汇 | [From seasons to signals: A macro and systematic guide to FX seasonality](https://data.freeride-ai.io/api/v1/files/80116095-f1fb-421d-9457-7ff9770dfc06/content) | 研究如何从季节规律构造货币交易信号。 | 方法专题（单篇样本） · 正文 | 2026-07-06 | OpenList 历史档案 |
 | Global Index Volatility Chartbook | 股指波动率 | [Global Index Volatility Chartbook](https://data.freeride-ai.io/api/v1/files/b6bad260-9de6-43b4-b581-e5ed749e8431/content) | 横向比较股票指数波动率及其变化。 | 栏目（仅核一期） · 正文 | 2026-07-20 | OpenList 历史档案 |
-| Global Factor Performance Summary | 股票因子 | [Global Factor Performance Summary: September 2026 - AI Reassessment Meets Long-End Yields Surge](https://data.freeride-ai.io/api/v1/files/5a5797fb-7100-4fb9-be46-d613a085a37d/content) | 追踪不同宏观环境下股票风格因子的收益差异。 | 栏目（仅核一期） · 正文 | 2026-10-12 | OpenList 历史档案 |
+| Global Quantitative Strategy — Global Factor Performance Summary | 股票因子 | [Global Factor Performance Summary: September 2026 - AI Reassessment Meets Long-End Yields Surge](https://data.freeride-ai.io/api/v1/files/5a5797fb-7100-4fb9-be46-d613a085a37d/content) | 比较九个 MSCI 股票市场的估值、盈利、价格动量和质量因子收益。 | 月刊（两期已核） · 正文 | 2026-10-12 | OpenList 历史档案 |
 | Japan Quant Narrative Radar | 股票因子 | [Japan Quant Narrative Radar: QMI減速期でも値上げが効く消費株‐外食は　AIに左右されない希少な成長株、ファクター特性で銘柄選択](https://data.freeride-ai.io/api/v1/files/4e128903-1e65-4f96-b19b-de83d47b35e4/content) | 用 QMI 阶段和提价能力构建日股消费股候选池，比较外食企业的因子特征。 | 栏目（仅核一期） · 题名 | 2026-11-26 | Finance Research |
 | Asia Pacific Equity Derivatives Highlights | 股票波动率相对价值 | [Asia Pacific Equity Derivatives Highlights: Long Japan equity volatility, Volatility positioning and dynamics](https://data.freeride-ai.io/api/v1/files/90981f66-bd4a-4203-8faf-c6077416e0b9/content) | 研究亚太股票期权的波动率及远期波动率交易结构。 | 栏目（仅核一期） · 正文 | 2023-04-18 | OpenList 历史档案 |
 | 商品系统策略风险溢价 | 跨资产与商品策略 | [Sticks &amp; Stones: Our Commodities Risk Premia Primer](https://data.freeride-ai.io/api/v1/files/201ce810-152e-4bba-9f84-fa951748bf4f/content) | 对照趋势、套息、偏度、基差动量及持仓信号，考察组合后的表现与其对股债配置的影响。 | 方法专题（单篇样本） · 正文 | 2026-11-06 | Finance Research、旧逐篇索引 |
