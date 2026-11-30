@@ -73,9 +73,17 @@ Finance Research 检索覆盖 23 个一级目录的 22,007 条文件记录，包
 <a id="jpm-global-quantitative-strategy"></a>
 ### Global Quantitative Strategy
 
-J.P. Morgan 全球量化团队。2026 年 7 月 23 日原件首页右上角为 Global Markets Strategy，左栏主标题为 Global Quant Strategy，右侧作者栏以 Global Quantitative Strategy 列出 Khuram Chaudhry、Ayub Hanif 和 William Summer。下列三个已收专题可按用途追读，团队入口不另计数。
+**逐篇查询**　下载 Excel 后打开 **JPM GQS 逐篇报告**，可按发行日排序，按所属系列、团队归属或原刊署名筛选，并从同一行打开原件或书目证据。报告期与发行日分别列示，仅知年月时发行日留空。部分来源需登录。[下载 catalog.xlsx](https://raw.githubusercontent.com/Lancewang1/stock-research-public/main/reports/macro-fixed-income-research-catalog/catalog.xlsx)
 
-- **盈利预期与价格背离**。对照一个月和三个月的净 EPS 修正、预测分歧，以及质量与风险因子的相对收益。仅核到这一期。[Global Quant Strategy · EPS Revisions Landscape: Earnings Up, Prices Down; When Revisions Don’t Deserve a Rally!（2026-07-23）](https://data.freeride-ai.io/api/v1/files/609ce629-d9bb-4cc1-a86d-096f5c7413ce/content)
+截至 2026-11-30，原件中可确认归属的有 **28 篇**（2019-04-24 至 2026-11-27）。其中 13 篇直接署 Global Quantitative Strategy 或日文全称；15 篇署地区团队，另有当期全球量化负责人联署，或其当年地区分工可与全球团队首页名录核对。依据及页码随行列出。仅见地区署名的 3 篇原件另列待确认。[全球团队及地区分工，报告首页](https://data.freeride-ai.io/api/v1/files/609ce629-d9bb-4cc1-a86d-096f5c7413ce/content)
+
+另有 7 篇仅核到书目，含 4 篇 GQS 自引及 3 篇地区团队自引、原刊归属待确认。其余 122 行是相近署名的归属线索。历史组 112 行、近期组 51 行，跨组 3 篇重合，去重后共 160 行。初版五份原件和 2023-02-21 的 *Income Strategies* 均可逐篇打开。
+
+检索覆盖百度 OpenList 的 2018–2026H1 九份年度索引（269,087 个含 PDF 的文本行）及 2026 年 7–10 月周包（23,462 条），另查 Finance research 全部 23 个目录（22,638 条）、夸克 2026 年 1–8 月外资目录（12,371 条）和其他可见平台资料。上述范围含重复及非 JPM 文件。匿名访问 JPM 研究门户须登录，未归档的期次、泛名及难辨的扫描件仍有缺口。2018 年 3 月 ESGQ 方法报告在月刊中只见月份，确切原题与发行日待查。[ESGQ 引文，PDF 第 21 页](https://data.freeride-ai.io/api/v1/files/26b27646-e1b5-4559-9dd3-1928c0abb0e1/content)
+
+J.P. Morgan 全球量化团队。2026 年 7 月 23 日原件首页右上角为 Global Markets Strategy，左栏主标题为 Global Quant Strategy，右侧作者栏以 Global Quantitative Strategy 列出 Khuram Chaudhry、Ayub Hanif 和 William Summer。下列三个专题列举初版样本，逐篇覆盖见上方 Excel。
+
+- **盈利预期与价格背离**。对照一个月和三个月的净 EPS 修正、预测分歧，以及质量与风险因子的相对收益。初版收录 7 月 23 日一期。[Global Quant Strategy · EPS Revisions Landscape: Earnings Up, Prices Down; When Revisions Don’t Deserve a Rally!（2026-07-23）](https://data.freeride-ai.io/api/v1/files/609ce629-d9bb-4cc1-a86d-096f5c7413ce/content)
 - **欧洲风格轮动**。European Quant Strategy 的 Style Investing 用欧洲量化宏观指数（QMI）判断周期阶段。2 月号解释复苏阶段为何偏好价值，7 月号分析质量风格转强的五个信号。两期作者栏均列上述三人；7 月 23 日原件第 43 页明确称这一欧洲栏目为月刊。[Style Investing: QMI = Recovery, Prefer Value, Why Quality is still Risky!（2026-02-04）](https://data.freeride-ai.io/api/v1/files/26b27646-e1b5-4559-9dd3-1928c0abb0e1/content) · [Style Investing: 5 Signals the Quality Trade is About to Turn.（2026-07-31）](https://data.freeride-ai.io/api/v1/files/417ed6ed-cc86-423a-8c33-fb5a8221ae0d/content)
 - **全球股票因子月度表现**。Global Factor Performance Summary 按 MSCI 股票市场比较估值、盈利、价格动量和质量因子；2026 年 10 月号首页注明月刊及九个市场范围。副标题月份为观察期，括号日期为发行日。[December 2024 - Quality Defies Higher-For-Longer Scenario to Lead Style Gains（2025-01-08）](https://data.freeride-ai.io/api/v1/files/13217849-efbb-4f93-b42e-710fed2e07ec/content) · [September 2026 - AI Reassessment Meets Long-End Yields Surge（2026-10-12）](https://data.freeride-ai.io/api/v1/files/5a5797fb-7100-4fb9-be46-d613a085a37d/content)
 
