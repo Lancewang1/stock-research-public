@@ -1,12 +1,24 @@
 {
-  "generatedAt": "2026-12-04T19:12:10+00:00",
+  "generatedAt": "2026-12-05T01:52:49+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
     {
       "date": "05 Dec",
-      "time": "00:08 HKT",
-      "publishedAt": "2026-12-05T00:08:12+08:00",
+      "time": "07:33 HKT",
+      "publishedAt": "2026-12-05T07:33:41+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5"
+    },
+    {
+      "date": "05 Dec",
+      "time": "06:55 HKT",
+      "publishedAt": "2026-12-05T06:55:51+08:00",
       "kind": "NEWS",
       "source": "Reuters",
       "eventId": "us-fomc-sep",
@@ -16,9 +28,21 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5"
     },
     {
-      "date": "04 Dec",
-      "time": "23:53 HKT",
-      "publishedAt": "2026-12-04T23:53:06+08:00",
+      "date": "05 Dec",
+      "time": "03:50 HKT",
+      "publishedAt": "2026-12-05T03:50:01+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-payrolls-aug",
+      "title": "Dollar drops after jobs report but set for weekly gain",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5"
+    },
+    {
+      "date": "05 Dec",
+      "time": "03:24 HKT",
+      "publishedAt": "2026-12-05T03:24:13+08:00",
       "kind": "NEWS",
       "source": "Reuters",
       "eventId": "us-payrolls-aug",
@@ -26,30 +50,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5"
-    },
-    {
-      "date": "04 Dec",
-      "time": "22:52 HKT",
-      "publishedAt": "2026-12-04T22:52:21+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-payrolls-aug",
-      "title": "US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5"
-    },
-    {
-      "date": "04 Dec",
-      "time": "22:49 HKT",
-      "publishedAt": "2026-12-04T22:49:57+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-payrolls-aug",
-      "title": "Dollar drops after jobs report but still up for the week",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5"
     },
     {
       "date": "04 Dec",
@@ -65,18 +65,6 @@
     },
     {
       "date": "04 Dec",
-      "time": "20:50 HKT",
-      "publishedAt": "2026-12-04T20:50:19+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-payrolls-aug",
-      "title": "Wall St set for cautious open before payrolls data as AI fears dominate",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5"
-    },
-    {
-      "date": "04 Dec",
       "time": "18:48 HKT",
       "publishedAt": "2026-12-04T18:48:53+08:00",
       "kind": "NEWS",
@@ -86,18 +74,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGllNkh0WjNFNDlrYnRiVTdnanAwWTAwOTNkSFAwNHp5UGRuMmRBYVo3eElMZlU5Umt2bXJzR0RaQXdMUnc5X1hNS2g2UXhJbDEyaXNFdDBxOFJZMG1ueG9NQkRsUXJzWlkyc0tERlRvNHlxbW9nWkhfWTJ5SGJ5VVZTWWdWZ2dYTnlaVg?oc=5"
-    },
-    {
-      "date": "04 Dec",
-      "time": "18:02 HKT",
-      "publishedAt": "2026-12-04T18:02:26+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-fomc-sep",
-      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5"
     },
     {
       "date": "04 Dec",
@@ -112,9 +88,9 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5"
     },
     {
-      "date": "03 Dec",
-      "time": "10:33 HKT",
-      "publishedAt": "2026-12-03T10:33:00+08:00",
+      "date": "04 Dec",
+      "time": "01:29 HKT",
+      "publishedAt": "2026-12-04T01:29:30+08:00",
       "kind": "NEWS",
       "source": "Reuters",
       "eventId": "us-fomc-sep",
@@ -134,30 +110,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5"
-    },
-    {
-      "date": "02 Dec",
-      "time": "22:46 HKT",
-      "publishedAt": "2026-12-02T22:46:36+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-payrolls-aug",
-      "title": "US private payroll gains below expectations in November, October data revised lower",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmFWMXVCYXhfcHo2ZjNjY2FXbVIwd1l6RU02SGlXZWhfWThFQ0xNQ1FLRzNkTnFKdnJpR0dZN21XUEQxZWlRa281QUxUTC1pTzg5TGlfZTVLTWF4UThQWlgzZ3h5bHZtZDVjYXJMWVRVSnk1cTlybzY2WXc1NmpuSmRxdGRBREM4MTc1TG5wSm1LME1haG5rY3kwdWJzc2V0dHJSMw?oc=5"
-    },
-    {
-      "date": "02 Dec",
-      "time": "21:49 HKT",
-      "publishedAt": "2026-12-02T21:49:09+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-fomc-sep",
-      "title": "Fed to raise interest rates this month and again early next year",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5"
     },
     {
       "date": "01 Dec",
@@ -218,6 +170,54 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnhYS2hsVENzOW9lbGxhZHNXZGptazRlOW5IUk1MRThqUi02N3N6VklkTDVnMk9DT3lKWVNJVzBacW5zVUNEamw5TzhtTWluRVNheC1pcDZFUGVEREZHMG5aVGxXT1RQVEQ0Q1dnT3BWMHNQMkFUWWZZeTZaWkQydWtvVEctbnpnZWV0MExYa29fTEZjcFJjemNHSEpjdHM5Y2tsZkpUYkhrX0xRRU5ybTNxTDM?oc=5"
+    },
+    {
+      "date": "12 Nov",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-11-12T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Bloomberg",
+      "eventId": "us-cpi-aug",
+      "title": "What’s Flashing Warning Signs for Fed in Latest US CPI Report",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORks0enhnTkV3Q2hSYVN6NXp6WUh3Q1phX2VvbzJ3M1N4Z3ZfNmdfQmhJX09HTGw5WHc0Y0Z6WHZVbHRmMm9wbGg4Tm9DQ21talBaa1JscVNuSTZDdDlLN3V3S0g0azhranRBOGZSNlNzRkRQd3lra1RQZ0VrVEU5bEt2dER4VkdlWE1COEpPSC10Z0ViOUFwSzZPVjFHVXlQSm16SWctNmlEWFQ2dFBVOF9n?oc=5"
+    },
+    {
+      "date": "11 Nov",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-11-11T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-cpi-aug",
+      "title": "Goldman adds another rate hike to Fed outlook after hot inflation data",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGZrcC11RmpmMVp3a09iZl9aR2N6TDVFV2d1eE50MzBMT0hkZFMtbXFteWFvcDBnSEM0MXdhWFJmM0d4eXZNVFMtNDA2VHozS0UyeEdWcGtQanctN3pxdVVVeWRacnFxS2d3N1I1MktUbUVISWhwZ0VibFgtTWVUX0ZtelYwSmJMQXdUbDJqZmxPMklpS2c?oc=5"
+    },
+    {
+      "date": "10 Nov",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-11-10T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-cpi-aug",
+      "title": "Instant view: Hot October inflation report rattles markets",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRGxVcWRPUjR6aDlqZEVjYjNScVg4MHpQRXQ0Z1VBLU5WbENmYi1XWlJUOWt3MFdlNGdJcVlaRjEtUzZUd0dYVXJDTEY2Ung1Nm9meGZfWFpUYnVPbElHQjJIaW9pVUQwWWY0czJsMEV0YkNTNmh0SDA5MVM3dVhaRUI1Q19JLTlIVFM3SHJKSEU3MmNZczROOExR?oc=5"
+    },
+    {
+      "date": "10 Nov",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-11-10T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Fed's Waller plans to support at least a quarter-point rate hike in December",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3RjbDlfcXFBbHp0SVRSeHIzZHFTTnY5bjBuWGszTTMzUmxLUXNzRTFid29sbXV1emJSZWMwTEo4V2dWYjJ3TGlESmRlRzdFcDdQU3RxWi1QVEZrRlNBU0N3NG50WUNBWVdXbnZFS0RuVDNyRVdGWm1aRjFjWGRlRFRoTFhlbFMwQ1NjbTZMd2x0cnlHR0F4d2JNV3dKcHFOOE5TRFVsSlc5ekxoQ0E?oc=5"
     }
   ]
 }
