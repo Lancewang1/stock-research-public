@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-07T22:58:46+00:00",
+  "generatedAt": "2026-12-08T08:16:50+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
+    {
+      "date": "08 Dec",
+      "time": "13:35 HKT",
+      "publishedAt": "2026-12-08T13:35:34+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Gold subdued as markets await Fed decision",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5"
+    },
     {
       "date": "08 Dec",
       "time": "03:59 HKT",
@@ -38,18 +50,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5"
-    },
-    {
-      "date": "08 Dec",
-      "time": "00:08 HKT",
-      "publishedAt": "2026-12-08T00:08:40+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-cpi-aug",
-      "title": "NY Fed finds moderating expected inflation and anxiety over finances",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2U1V1BSQjRiN2hNZVZKQUFOMXlNRUh1WWhCWlZMOTRwQ0Z5enMxUkQzdkFoMFFIbXRzUnVpSnJ5dU40VnZ1UW9IMlZNNUpsS1RpZ0NCNE5RU0xqTTVxTlE4ZV9nMVFTNWxuX281TURCN1B3SWlGeEVOY0IzNkIwc3R3QzE4eDlWY0c4cXZuczYyUHpfVGxFNDBaZGJpb2RJM0tWME54TE1lUUJ1RlE?oc=5"
     },
     {
       "date": "08 Dec",
@@ -101,18 +101,6 @@
     },
     {
       "date": "07 Dec",
-      "time": "08:00 HKT",
-      "publishedAt": "2026-12-07T08:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Watch What Matters More for Markets, CPI or Fed Decision?",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjQ3N3Q0b2tWeFQyclg1eU1nbmwzYmJtNXpnUW5nLWZBUkxCazh3MXJ4YzJIaGNES2J3aEt5VVN3dm1YS0FJaHU0NzE2dmxJbTkxYXBZLWxvZ1JxMi11dlBQZ1NkRVVxZ1pfc3ZUVkMxQWNqdU9HbmdKQ1Y1Y3c0M1owSmZNMmJmRmY0eXFPX0Q5NlZrU0s4WWN4SlRGd29vRUg4aDY2VQ?oc=5"
-    },
-    {
-      "date": "07 Dec",
       "time": "05:46 HKT",
       "publishedAt": "2026-12-07T05:46:25+08:00",
       "kind": "NEWS",
@@ -149,18 +137,6 @@
     },
     {
       "date": "05 Dec",
-      "time": "02:02 HKT",
-      "publishedAt": "2026-12-05T02:02:00+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-fomc-sep",
-      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5"
-    },
-    {
-      "date": "05 Dec",
       "time": "01:41 HKT",
       "publishedAt": "2026-12-05T01:41:41+08:00",
       "kind": "NEWS",
@@ -182,6 +158,18 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcE4tR29PNDVLaXhuWGFrRU5QdzgwOTlQXzRNOXdObzd1TjJBZlRuXzFyZHJ5ZWNvd0doZ3kxZGZKaTdHblFpMmZYN3ctUWFMWmI2MFFRVXdkRTRvYW83bTlwMVFHdVd1cU1GTFkta1AwVGpjY25aOGRuSXlFcWlOV25laGZHdnVoNG5qU0hMN3Rzb2F5cHpacGlHRGw?oc=5"
+    },
+    {
+      "date": "04 Dec",
+      "time": "18:02 HKT",
+      "publishedAt": "2026-12-04T18:02:00+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5"
     },
     {
       "date": "04 Dec",
@@ -218,6 +206,18 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5"
+    },
+    {
+      "date": "01 Dec",
+      "time": "20:26 HKT",
+      "publishedAt": "2026-12-01T20:26:49+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-payrolls-aug",
+      "title": "Gold declines as firm dollar weighs; US jobs data in focus",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5"
     }
   ]
 }
