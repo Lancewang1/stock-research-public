@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-11T18:19:45+00:00",
+  "generatedAt": "2026-12-12T09:57:06+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
+    {
+      "date": "12 Dec",
+      "time": "04:50 HKT",
+      "publishedAt": "2026-12-12T04:50:59+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-cpi-aug",
+      "title": "Fed policymakers express concerns about inflation path",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5"
+    },
     {
       "date": "11 Dec",
       "time": "19:56 HKT",
@@ -53,78 +65,6 @@
     },
     {
       "date": "11 Dec",
-      "time": "06:00 HKT",
-      "publishedAt": "2026-12-11T06:00:03+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5"
-    },
-    {
-      "date": "11 Dec",
-      "time": "05:18 HKT",
-      "publishedAt": "2026-12-11T05:18:42+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlJQSXFjVnBBS0xOVV82UlpnSV9Hdy1kLTJrS2VLdXV6OHVra2wxTUMzdzJESlozTkxPM1VKVEh5dmxUeXJnVjFpZHZLdEhWNUc1R0FOckFsLURCNlEwNEdPZzFQWFJrWVJZSGF0OTh3Q2JCQk1PSEcxNlp3cTF1ajFKaExZSzY2eHZTQk9MeHl4YzFuUzBYLVROOTZvTVhUbGVDNF9sSlZYNk5ySEJNUUtnWQ?oc=5"
-    },
-    {
-      "date": "11 Dec",
-      "time": "05:10 HKT",
-      "publishedAt": "2026-12-11T05:10:22+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5"
-    },
-    {
-      "date": "11 Dec",
-      "time": "05:08 HKT",
-      "publishedAt": "2026-12-11T05:08:48+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5"
-    },
-    {
-      "date": "11 Dec",
-      "time": "05:07 HKT",
-      "publishedAt": "2026-12-11T05:07:21+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTFtbTFQSlZBQUlSTmhPbU9kQTNOUUNveEttOFVoY0thYXFLZGlZdjNLNjM3YzBMbW9Sc2VlSnNKS1FTa2k2bGc0cTVaZHVTS180OURzSFY4dkdsS1hLUHBweDk3QUZFSVdCM0tEbVlidW1ib0ptak1STy1VUVJFdTNGSDZtSmgweTA1a2hHano0WE1YSVk3d3RxVFJ3ZXZBRThIRHNkYlZLTkRTc2FNM1pB?oc=5"
-    },
-    {
-      "date": "11 Dec",
-      "time": "04:38 HKT",
-      "publishedAt": "2026-12-11T04:38:35+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-fomc-sep",
-      "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5"
-    },
-    {
-      "date": "11 Dec",
       "time": "04:30 HKT",
       "publishedAt": "2026-12-11T04:30:45+08:00",
       "kind": "NEWS",
@@ -149,20 +89,8 @@
     },
     {
       "date": "10 Dec",
-      "time": "19:45 HKT",
-      "publishedAt": "2026-12-10T19:45:29+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-fomc-sep",
-      "title": "COMMENTARY: Morning Bid: Fed delivers lump of coal",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUpVNW1jNjkyUkpCb2xSUHd0MENycUZtOG9CTUxlNzFHanotRFJrU0lOMWQyTmJRc28yUjUxUFBqTW50VUJ0b3V5d2F2RVFaNjYtaUp6SkhNZGVsc3JiX0hERVpsVE96UUt3YUs5bS1BV0RTMnJ0Tm5odXRGY2VxYUU0QU9NTlRsYkVzc1g0aUxBYmVibzJR?oc=5"
-    },
-    {
-      "date": "10 Dec",
-      "time": "10:31 HKT",
-      "publishedAt": "2026-12-10T10:31:00+08:00",
+      "time": "22:12 HKT",
+      "publishedAt": "2026-12-10T22:12:35+08:00",
       "kind": "NEWS",
       "source": "Reuters",
       "eventId": "us-fomc-sep",
@@ -173,15 +101,15 @@
     },
     {
       "date": "10 Dec",
-      "time": "07:05 HKT",
-      "publishedAt": "2026-12-10T07:05:36+08:00",
+      "time": "19:45 HKT",
+      "publishedAt": "2026-12-10T19:45:29+08:00",
       "kind": "NEWS",
-      "source": "Bloomberg",
+      "source": "Reuters",
       "eventId": "us-fomc-sep",
-      "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
+      "title": "COMMENTARY: Morning Bid: Fed delivers lump of coal",
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUpVNW1jNjkyUkpCb2xSUHd0MENycUZtOG9CTUxlNzFHanotRFJrU0lOMWQyTmJRc28yUjUxUFBqTW50VUJ0b3V5d2F2RVFaNjYtaUp6SkhNZGVsc3JiX0hERVpsVE96UUt3YUs5bS1BV0RTMnJ0Tm5odXRGY2VxYUU0QU9NTlRsYkVzc1g0aUxBYmVibzJR?oc=5"
     },
     {
       "date": "10 Dec",
@@ -208,16 +136,88 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
     },
     {
-      "date": "10 Dec",
-      "time": "03:05 HKT",
-      "publishedAt": "2026-12-10T03:05:05+08:00",
+      "date": "09 Dec",
+      "time": "04:49 HKT",
+      "publishedAt": "2026-12-09T04:49:40+08:00",
       "kind": "NEWS",
       "source": "Reuters",
       "eventId": "us-fomc-sep",
-      "title": "Fed policymakers see two more rate hikes in 2027, forecasts show",
+      "title": "Gold edges down as traders brace for Fed's final rate decision of the year",
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjlTN2lGRGw5TG9RVFJhX1VVbmN1NElUemx5U3NDUU05dFFvN1R4UlB0bmo3VWVoQkR5cExqQ3dud1JaM2t3d0dGXy1hVmxuSWVILVRXV2tYWFQtUzVTR21iemtRQU1fLWRQamt0dUw0RlpJaVk3bFZiV0l5aWhkY1BSejJyaVkzNjIzV20tbHJDYmx4Q3pmV29XZnJod1dIUHozWlBLbXY?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5"
+    },
+    {
+      "date": "08 Dec",
+      "time": "02:23 HKT",
+      "publishedAt": "2026-12-08T02:23:49+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Bond investors brace for Fed hike, but some wonder if it's warranted",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5"
+    },
+    {
+      "date": "07 Dec",
+      "time": "20:26 HKT",
+      "publishedAt": "2026-12-07T20:26:29+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-payrolls-aug",
+      "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5"
+    },
+    {
+      "date": "07 Dec",
+      "time": "20:04 HKT",
+      "publishedAt": "2026-12-07T20:04:40+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "UBS sees Bank of England raising rates in December as market pressure builds",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1JjNVFJNEtkX0YyQ1l1SW1yRF9pRE50ZHF5ckVJenpzSERhemE2M080Wkhac3lpclY1aVdxVjhkaXlWWUowWDgzYVNyRlowMXUwQkkzTWhQOHVHMVBmUk9zcWlST1JpZXhtWkx2RGJ6Q2RwbXEyZUpRXzU1Y0dMZ0xEMkxna0VFdUFmbHVCWUlVSGRhaEFwSExoWjdXdXZSUExRdmI1aEI?oc=5"
+    },
+    {
+      "date": "07 Dec",
+      "time": "10:27 HKT",
+      "publishedAt": "2026-12-07T10:27:06+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5"
+    },
+    {
+      "date": "07 Dec",
+      "time": "09:36 HKT",
+      "publishedAt": "2026-12-07T09:36:00+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlFUamh0RWFkcjU2RU8xSTlsaXF6Nl9MSF9UQmhNLTFIVkM4Z21oUnoyRGh3a3VXc0RlYkZ4NDlITC1EVUpWeW1GR1NyRU9YWDBVbFpLZE0wblNfUUZxYWtIdTFvM1FEQk0zS2ZZRndsZVRuSV9hdU9kRWJvYnlfYnE1Z2RVY2FuaG5XYmZXVWRZakNzbi1ETDMxbWVPQk9Z?oc=5"
+    },
+    {
+      "date": "05 Dec",
+      "time": "06:55 HKT",
+      "publishedAt": "2026-12-05T06:55:51+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5"
     }
   ]
 }
