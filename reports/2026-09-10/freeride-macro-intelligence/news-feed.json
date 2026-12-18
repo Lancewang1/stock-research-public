@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-18T20:35:43+00:00",
+  "generatedAt": "2026-12-18T23:56:04+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
+    {
+      "date": "19 Dec",
+      "time": "04:44 HKT",
+      "publishedAt": "2026-12-19T04:44:52+08:00",
+      "kind": "NEWS",
+      "source": "Financial Times",
+      "eventId": "us-cpi-aug",
+      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZktWbTdQM1ZJaWlwOHZpU3dXWjlnOGMtc1VHRWtzbG5lXzRXUU1NcVhURzlxeEowRTFIWm1tY1d0SGdKSm9JVDIxWHZBdC1XbU1HRmNpb2x3Ungwb3B6MHdFUWc4ejFRdXVYaHZrRTliTTQ2ODFTQjdHY1M2cFNDd3U2N2E?oc=5"
+    },
     {
       "date": "19 Dec",
       "time": "00:22 HKT",
@@ -86,18 +98,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5"
-    },
-    {
-      "date": "11 Dec",
-      "time": "05:50 HKT",
-      "publishedAt": "2026-12-11T05:50:58+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-fomc-sep",
-      "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5"
     },
     {
       "date": "11 Dec",
@@ -201,23 +201,23 @@
       "publishedAt": "2026-12-06T16:00:00+08:00",
       "kind": "NEWS",
       "source": "Financial Times",
+      "eventId": "us-fomc-sep",
+      "title": "Economists expect back-to-back rate rises from Federal Reserve, FT poll shows",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2hmZHJLSVVXczNKVjRtSml2OE1aTURZczVSVFdpX0JOS0tUTUtTNHkyVDNSUjZQaXFCa1lCRTlpVEM5NEhoSzAyak45MWJxTDVDRTktX3ZOZ3p6b1dQZkxTYzRXajRDcF9GbUphRTJRRVpCbFpLQUpmX3lJWkdUM0pyQW0?oc=5"
+    },
+    {
+      "date": "06 Dec",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-12-06T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Financial Times",
       "eventId": "us-cpi-aug",
       "title": "The US Fed should hold its nerve on inflation",
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmpUQnEtS25YTU1ZM25qVVdOUURoM3FqSDJqYjZOOUtsbFAxcE5TNFA3WXpld3BFY28wQTdWcm9GUEQ4ZlVWaHJkR3Bnb3NlcXJ5MGE1NFpCanJjQ2ZIbXlBOE9HX3dmd191emRkczBwcnpiZjVvbTJ4NElSWG9XRm9xZ0s?oc=5"
-    },
-    {
-      "date": "04 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-04T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-payrolls-aug",
-      "title": "VIEW Soft November jobs report complicates Fed math",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcE4tR29PNDVLaXhuWGFrRU5QdzgwOTlQXzRNOXdObzd1TjJBZlRuXzFyZHJ5ZWNvd0doZ3kxZGZKaTdHblFpMmZYN3ctUWFMWmI2MFFRVXdkRTRvYW83bTlwMVFHdVd1cU1GTFkta1AwVGpjY25aOGRuSXlFcWlOV25laGZHdnVoNG5qU0hMN3Rzb2F5cHpacGlHRGw?oc=5"
     }
   ]
 }
