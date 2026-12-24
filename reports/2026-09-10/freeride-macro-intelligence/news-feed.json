@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:58:30+00:00",
+  "generatedAt": "2026-12-24T08:57:51+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
@@ -14,6 +14,30 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5"
+    },
+    {
+      "date": "24 Dec",
+      "time": "06:00 HKT",
+      "publishedAt": "2026-12-24T06:00:38+08:00",
+      "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-cpi-aug",
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
+    },
+    {
+      "date": "24 Dec",
+      "time": "04:42 HKT",
+      "publishedAt": "2026-12-24T04:42:28+08:00",
+      "kind": "NEWS",
+      "source": "Bloomberg",
+      "eventId": "us-cpi-aug",
+      "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5"
     },
     {
       "date": "24 Dec",
@@ -62,30 +86,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5"
-    },
-    {
-      "date": "22 Dec",
-      "time": "08:49 HKT",
-      "publishedAt": "2026-12-22T08:49:00+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-cpi-aug",
-      "title": "Dollar slips ahead of PCE inflation data",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5"
-    },
-    {
-      "date": "20 Dec",
-      "time": "05:00 HKT",
-      "publishedAt": "2026-12-20T05:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5"
     },
     {
       "date": "19 Dec",
