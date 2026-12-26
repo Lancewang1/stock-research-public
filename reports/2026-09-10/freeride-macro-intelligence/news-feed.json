@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:39:28+00:00",
+  "generatedAt": "2026-12-26T01:50:22+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
@@ -26,18 +26,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
-    },
-    {
-      "date": "24 Dec",
-      "time": "05:08 HKT",
-      "publishedAt": "2026-12-24T05:08:22+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5"
     },
     {
       "date": "24 Dec",
@@ -218,6 +206,18 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjdrLXVuQjAzYzFtU1N0R0gwVWpMekZqWWxHdFdRVDRsQVI0d3FOeG9Mbmppa3BtOXJQdWt3bEhaU0ZKaHlUZi14YXFmb0xTaEprcTl5aUI5Y2IyYlk0Z2hiZHFCWGljdzJMQUlwc1ZQQThiNklfYzNXRHltU2NhUjY4cDc?oc=5"
+    },
+    {
+      "date": "09 Dec",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-12-09T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Financial Times",
+      "eventId": "us-fomc-sep",
+      "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5"
     }
   ]
 }
