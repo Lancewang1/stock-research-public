@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-26T19:45:11+00:00",
+  "generatedAt": "2026-12-26T23:08:11+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
-    {
-      "date": "24 Dec",
-      "time": "04:42 HKT",
-      "publishedAt": "2026-12-24T04:42:28+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5"
-    },
     {
       "date": "23 Dec",
       "time": "23:54 HKT",
@@ -218,6 +206,18 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5"
+    },
+    {
+      "date": "06 Dec",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-12-06T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Financial Times",
+      "eventId": "us-fomc-sep",
+      "title": "Economists expect back-to-back rate rises from Federal Reserve, FT poll shows",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2hmZHJLSVVXczNKVjRtSml2OE1aTURZczVSVFdpX0JOS0tUTUtTNHkyVDNSUjZQaXFCa1lCRTlpVEM5NEhoSzAyak45MWJxTDVDRTktX3ZOZ3p6b1dQZkxTYzRXajRDcF9GbUphRTJRRVpCbFpLQUpmX3lJWkdUM0pyQW0?oc=5"
     }
   ]
 }
