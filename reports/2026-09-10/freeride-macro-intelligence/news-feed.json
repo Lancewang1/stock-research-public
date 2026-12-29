@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:07:53+00:00",
+  "generatedAt": "2026-12-29T03:01:51+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
@@ -16,18 +16,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01aGhjTFVFeGo1dUlOdl8zdjB6Y1BiZUZWT0R5S2VYeUJUNVQyMEIyUVBTV1F0ZjN4MHRaR0RBbUE2UzN2aU5FWTFZaTRKZ3h4c3h0Rm5mMjJyWmNoZnBfLVRTaXBES3o3QkJ0eC1PamE?oc=5"
     },
     {
-      "date": "16 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-16T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Financial Times",
-      "eventId": "us-fomc-sep",
-      "title": "Top Federal Reserve official warns of threat to financial stability from AI boom",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDVFdEllVHljdS11YnZlb2lLSXg1RXhxRXZNV2RjeXFXWnJkeVFsemJWSUtfVGVvdDhjVXVkdm5pVzE1VmRsdkx3b3lpWl9WN1BMcG11VHY5NHF6NWQtT2ttdWNkMTNyQjVmRHQwbndnMURiZnBKN0FkY0ZEYmhyNl8yQVE?oc=5"
-    },
-    {
       "date": "11 Dec",
       "time": "16:00 HKT",
       "publishedAt": "2026-12-11T16:00:00+08:00",
@@ -38,18 +26,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWng4TDcxX2M5SVUzYU5aYnZvXzdfaW9wbXY2NUpZbUFIdlJlWlFQMXlSTWI0aERvLUJncnNTaVN2a19pODJKSElNV19vLVBiZ0hxZjh1UEUyeHYxV1RadnZPeF9WQ1lPc3pPZGhlejFHcVhMbHdkVFpyMExXUUJyQVBOOUN1TkEzSi1KS184cm8ySGU5UHNj?oc=5"
-    },
-    {
-      "date": "11 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-11T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Financial Times",
-      "eventId": "us-fomc-sep",
-      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0RjTjlndUROampHTlhNZlBMVF8xMExqMWxVTU9CTkxsY2dxZjB5ZHhick1mZ053SHFRb1lDUVpqS0tJLWxoV1NRV0RQZU5Dd1ZNU05oeEo3ZmtNY0tSU3JxVkhSTlJBb1daYkcxVjdQZVU4LXN5VEh0SEpacEhGVnN0ZFk?oc=5"
     },
     {
       "date": "10 Dec",
@@ -80,12 +56,12 @@
       "time": "16:00 HKT",
       "publishedAt": "2026-12-10T16:00:00+08:00",
       "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+      "source": "Financial Times",
+      "eventId": "us-fomc-sep",
+      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0RjTjlndUROampHTlhNZlBMVF8xMExqMWxVTU9CTkxsY2dxZjB5ZHhick1mZ053SHFRb1lDUVpqS0tJLWxoV1NRV0RQZU5Dd1ZNU05oeEo3ZmtNY0tSU3JxVkhSTlJBb1daYkcxVjdQZVU4LXN5VEh0SEpacEhGVnN0ZFk?oc=5"
     },
     {
       "date": "10 Dec",
@@ -106,10 +82,34 @@
       "kind": "NEWS",
       "source": "Bloomberg",
       "eventId": "us-cpi-aug",
+      "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5"
+    },
+    {
+      "date": "10 Dec",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-12-10T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Bloomberg",
+      "eventId": "us-cpi-aug",
       "title": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5"
+    },
+    {
+      "date": "10 Dec",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-12-10T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Bloomberg",
+      "eventId": "us-cpi-aug",
+      "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5"
     },
     {
       "date": "09 Dec",
@@ -176,6 +176,18 @@
       "time": "16:00 HKT",
       "publishedAt": "2026-12-06T16:00:00+08:00",
       "kind": "NEWS",
+      "source": "Reuters",
+      "eventId": "us-fomc-sep",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5"
+    },
+    {
+      "date": "06 Dec",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-12-06T16:00:00+08:00",
+      "kind": "NEWS",
       "source": "Financial Times",
       "eventId": "us-fomc-sep",
       "title": "Economists expect back-to-back rate rises from Federal Reserve, FT poll shows",
@@ -206,18 +218,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGllNkh0WjNFNDlrYnRiVTdnanAwWTAwOTNkSFAwNHp5UGRuMmRBYVo3eElMZlU5Umt2bXJzR0RaQXdMUnc5X1hNS2g2UXhJbDEyaXNFdDBxOFJZMG1ueG9NQkRsUXJzWlkyc0tERlRvNHlxbW9nWkhfWTJ5SGJ5VVZTWWdWZ2dYTnlaVg?oc=5"
-    },
-    {
-      "date": "04 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-04T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Reuters",
-      "eventId": "us-payrolls-aug",
-      "title": "VIEW Soft November jobs report complicates Fed math",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcE4tR29PNDVLaXhuWGFrRU5QdzgwOTlQXzRNOXdObzd1TjJBZlRuXzFyZHJ5ZWNvd0doZ3kxZGZKaTdHblFpMmZYN3ctUWFMWmI2MFFRVXdkRTRvYW83bTlwMVFHdVd1cU1GTFkta1AwVGpjY25aOGRuSXlFcWlOV25laGZHdnVoNG5qU0hMN3Rzb2F5cHpacGlHRGw?oc=5"
     }
   ]
 }
