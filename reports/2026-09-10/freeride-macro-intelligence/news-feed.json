@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:14:06+00:00",
+  "generatedAt": "2026-12-31T11:13:01+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
@@ -26,6 +26,30 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5"
+    },
+    {
+      "date": "31 Dec",
+      "time": "03:53 HKT",
+      "publishedAt": "2026-12-31T03:53:10+08:00",
+      "kind": "NEWS",
+      "source": "Bloomberg",
+      "eventId": "us-fomc-sep",
+      "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5"
+    },
+    {
+      "date": "30 Dec",
+      "time": "12:33 HKT",
+      "publishedAt": "2026-12-30T12:33:50+08:00",
+      "kind": "NEWS",
+      "source": "Financial Times",
+      "eventId": "us-fomc-sep",
+      "title": "Revisiting our estimates for the Fed’s neutral rate",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TelR4eTExMjZaRE5QejlLUlRxRzFpcVpTLTBpY2UwcjV5ckJHLWZYVG5fdXJFT0pTay1rSVo4anBEaFczdW44cFlTYnRZZWc0V2dxa3JUcTl1Z3hFWWF5TXhVVVROdlNyT01WRFNrQm4?oc=5"
     },
     {
       "date": "18 Dec",
@@ -130,18 +154,6 @@
       "kind": "NEWS",
       "source": "Bloomberg",
       "eventId": "us-cpi-aug",
-      "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5"
-    },
-    {
-      "date": "10 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-10T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
       "title": "Here Are the Key Takeaways From US CPI Report for November",
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
@@ -206,18 +218,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2dDb3NTcXVtdFFqci1KYjM2eUpabFZYa0ZVeGZieVpMUmE4TmdEeVJEVy1LMEIzcGY3RkZqTEljVWhtMWR2RkUzekNBaDVXWHVPN1J3Wi1DZnh5NDlEc3dTNFJrM1dwQXlxcXB0SlhrQjROSHN3YXc5UnhSQUtla2NCcWx5cGs0dVVKYWNSUVpJM2xVS09BR0I1QVh6T2JhMHFuaE1peEV4ODJIUDc4Ujdsdjg?oc=5"
-    },
-    {
-      "date": "08 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-08T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Financial Times",
-      "eventId": "us-fomc-sep",
-      "title": "Economists expect Federal Reserve to make back-to-back rate increases",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSW1ISHdqMWpCWDRvcWI5cDYyZUR1QTdQckpRZVBGR2Fxb3FfSDFHYjZ4OE9IalNzZUFYaC1IYTlaT2VMU2xPWFd0UkhZVlJCSkFHbkdMbjYzc096dFRiZzhxZ0pnbUVHY09xWXRNSUkxNTlVYnN1NTllRzRSTHhzSk5zeDU?oc=5"
     }
   ]
 }
