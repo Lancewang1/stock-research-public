@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:46:47+00:00",
+  "generatedAt": "2027-01-01T07:42:55+00:00",
   "displayTimeZone": "Asia/Hong_Kong",
   "method": "Publisher-labelled Google News RSS; public headline metadata only",
   "items": [
@@ -50,6 +50,18 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5"
+    },
+    {
+      "date": "31 Dec",
+      "time": "03:53 HKT",
+      "publishedAt": "2026-12-31T03:53:10+08:00",
+      "kind": "NEWS",
+      "source": "Bloomberg",
+      "eventId": "us-fomc-sep",
+      "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5"
     },
     {
       "date": "18 Dec",
@@ -160,6 +172,18 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlZIT1RFWW5VVHExR19lcHJlOTZYOUxKaHB2VkdUXzF4dUR0bG5rM0ljblRQOVpKOTcxRG9vMnB3dGhHdzc5NFBUY20tXy16NUxaOFBJN3g4NXRlY1J2LVBnblBudlhOSDVuVmcyczg1eHZHQ1JSZ2lLVHJENGlvUUY2Z2tWN1NlWGxQYmhySVlTOFltcUdrLUVxZDFvLVE3VnZwdGpHUnk5WjBlVC1pTlNNWHJhX0k5Q21FTTdidzE?oc=5"
     },
     {
+      "date": "10 Dec",
+      "time": "16:00 HKT",
+      "publishedAt": "2026-12-10T16:00:00+08:00",
+      "kind": "NEWS",
+      "source": "Bloomberg",
+      "eventId": "us-cpi-aug",
+      "title": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
+      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
+      "access": "Open original article",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5"
+    },
+    {
       "date": "09 Dec",
       "time": "16:00 HKT",
       "publishedAt": "2026-12-09T16:00:00+08:00",
@@ -194,30 +218,6 @@
       "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
       "access": "Open original article",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5"
-    },
-    {
-      "date": "09 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-09T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Bloomberg",
-      "eventId": "us-cpi-aug",
-      "title": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2dDb3NTcXVtdFFqci1KYjM2eUpabFZYa0ZVeGZieVpMUmE4TmdEeVJEVy1LMEIzcGY3RkZqTEljVWhtMWR2RkUzekNBaDVXWHVPN1J3Wi1DZnh5NDlEc3dTNFJrM1dwQXlxcXB0SlhrQjROSHN3YXc5UnhSQUtla2NCcWx5cGs0dVVKYWNSUVpJM2xVS09BR0I1QVh6T2JhMHFuaE1peEV4ODJIUDc4Ujdsdjg?oc=5"
-    },
-    {
-      "date": "08 Dec",
-      "time": "16:00 HKT",
-      "publishedAt": "2026-12-08T16:00:00+08:00",
-      "kind": "NEWS",
-      "source": "Financial Times",
-      "eventId": "us-fomc-sep",
-      "title": "Economists expect Federal Reserve to make back-to-back rate increases",
-      "summary": "Public headline monitored for its read-through to the US inflation, labor and Federal Reserve event path.",
-      "access": "Open original article",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSW1ISHdqMWpCWDRvcWI5cDYyZUR1QTdQckpRZVBGR2Fxb3FfSDFHYjZ4OE9IalNzZUFYaC1IYTlaT2VMU2xPWFd0UkhZVlJCSkFHbkdMbjYzc096dFRiZzhxZ0pnbUVHY09xWXRNSUkxNTlVYnN1NTllRzRSTHhzSk5zeDU?oc=5"
     }
   ]
 }
